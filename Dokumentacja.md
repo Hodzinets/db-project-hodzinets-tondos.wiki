@@ -7,5 +7,8 @@ Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na kompute
 # Startup
 Żeby odpalić applikacje wystarczy wywołać skrypt `run.sh` który znajduje się w katalogu `/app` repozytorium. 
 
-![](https://user-images.githubusercontent.com/16435458/149370873-30aa3c3c-0f74-4836-8075-1370cff9b2ca.png)
+Wynikiem działania skryptu są stworzone dwa kontenery:
+- postgres
+- db-app
 
+![](https://user-images.githubusercontent.com/16435458/149370873-30aa3c3c-0f74-4836-8075-1370cff9b2ca.png)
