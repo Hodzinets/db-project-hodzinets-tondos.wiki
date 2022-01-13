@@ -8,8 +8,8 @@ Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na kompute
 Żeby odpalić aplikacje wystarczy wywołać skrypt `run.sh` który znajduje się w katalogu `/app` repozytorium. 
 
 Wynikiem działania skryptu są stworzone dwa kontenery:
-- postgres (działa na porcie 5432)
-- db-app (działa na porcie 8080)
+- db-app-postgres (instancja bazy dabnych, działa na porcie 5432)
+- db-app (api, działa na porcie 8080)
 
 Dane dostępowe do bazy danych
 `db-app-user:db-app-password`
