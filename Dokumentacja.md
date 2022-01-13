@@ -40,3 +40,14 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 ![image](https://user-images.githubusercontent.com/25098043/149393741-006ca2c9-75b6-464a-8e48-ab0f15e8c103.png)
 
 
+
+# Zrealizowane funkcjonalności
+
+- Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
+-- `Supplier`
+- Operacje składania zamówień na produkty
+-- za pomocą `/order` oraz BODY `{}`
+- kontrola zasobów za pomocą `liquibase`
+- transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
+- Operacje wyszukiwania informacji i raportowania (realizacja złożonych zapytań o dane)
+- itp.
