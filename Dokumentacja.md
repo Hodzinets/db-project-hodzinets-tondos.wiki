@@ -16,7 +16,27 @@ Dane dostępowe do bazy danych
 
 ![](https://user-images.githubusercontent.com/16435458/149370873-30aa3c3c-0f74-4836-8075-1370cff9b2ca.png)
 
-# Swagger
+# Baza danych
+Struktura bazy danych powstała w oparciu o Northwind
 
-# Liquibase i inicjalizacja
+![image](https://user-images.githubusercontent.com/25098043/149392748-ee1c3269-f9fc-48c0-a127-9ba6a7c2492b.png)
+
+# Swagger
+Zasoby udostępniane są za pomocą REST. Po uruchomieniu `./run.sh`, swagger ui nasłuchuje na porcie :8080
+
+![image](https://user-images.githubusercontent.com/25098043/149392682-889df9b5-0263-480d-adaa-ebcdddedf919.png)
+
+# Liquibase i inicjalizacja bazy danych
+
+Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase wypełnia stworzone za pomocą hibernate tabele korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
+
+Aby kontrolować wersję bazy danych, liquibase tworzy dwie wewnętrzne tabele - `databasechangelog` oraz `databasechangeloglock`. Tabele te są źródłem informacji dla liquibase o tym, które migracje (pliki z sql z powyższego katalogu zostały wykonane).
+
+![image](https://user-images.githubusercontent.com/25098043/149393678-08018e92-c8e4-4366-9c58-04f0b2aa28e2.png)
+
+
+Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji bazy danych w trakcie wykonywania inicjalizacji.
+
+![image](https://user-images.githubusercontent.com/25098043/149393741-006ca2c9-75b6-464a-8e48-ab0f15e8c103.png)
+
 
