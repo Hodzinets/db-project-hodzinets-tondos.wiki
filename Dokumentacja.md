@@ -16,3 +16,7 @@ Dane dostępowe do bazy danych
 
 ![](https://user-images.githubusercontent.com/16435458/149370873-30aa3c3c-0f74-4836-8075-1370cff9b2ca.png)
 
+# Swagger
+
+# Liquibase i inicjalizacja
+
