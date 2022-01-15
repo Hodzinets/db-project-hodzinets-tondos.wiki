@@ -28,7 +28,7 @@ Zasoby udostępniane są za pomocą REST. Po uruchomieniu `./run.sh`, swagger ui
 
 # Liquibase i inicjalizacja bazy danych
 
-Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase wypełnia stworzone za pomocą hibernate tabele korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
+Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase tworzy tabele oraz wypewnie ich korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
 
 Aby kontrolować wersję bazy danych, liquibase tworzy dwie wewnętrzne tabele - `databasechangelog` oraz `databasechangeloglock`. Tabele te są źródłem informacji dla liquibase o tym, które migracje (pliki z sql z powyższego katalogu zostały wykonane).
 
@@ -44,9 +44,34 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 # Zrealizowane funkcjonalności
 
 - Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
--- `Supplier`
+-- `Suppliers`
+-- `Categories`
 - Operacje składania zamówień na produkty
--- za pomocą `/order` oraz BODY `{}`
+-- za pomocą `/order` oraz BODY 
+`{
+  "customerId": "string",
+  "employeeId": 0,
+  "freight": true,
+  "orderDetails": [
+    {
+      "discount": 0,
+      "productId": 0,
+      "quantity": 0
+    }
+  ],
+  "requiredDate": "2022-01-15",
+  "shipAddress": "string",
+  "shipCity": "string",
+  "shipCountry": "string",
+  "shipName": "string",
+  "shipPostalCode": "string",
+  "shipRegion": "string",
+  "shipperId": 0
+}`
+- pobieranie danych z tabel
+-- 'Products'
+-- 'Customers'
+-- 'Employees'
 - kontrola zasobów za pomocą `liquibase`
 - transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
 - Operacje wyszukiwania informacji i raportowania (realizacja złożonych zapytań o dane)
