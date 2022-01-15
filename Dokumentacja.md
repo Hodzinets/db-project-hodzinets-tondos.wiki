@@ -69,7 +69,7 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
   "shipperId": 0
 }`
 - pobieranie danych z tabel
--- 'Products'
+- > `Products`
 -- 'Customers'
 -- 'Employees'
 - kontrola zasobów za pomocą `liquibase`
