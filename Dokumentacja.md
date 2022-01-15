@@ -44,8 +44,8 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 # Zrealizowane funkcjonalności
 
 - Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
--- `Suppliers`
--- `Categories`
+> `Suppliers`
+> `Categories`
 - Operacje składania zamówień na produkty
 -- za pomocą `/order` oraz BODY 
 `{
