@@ -19,12 +19,13 @@ Dane dostępowe do bazy danych
 # Baza danych
 Struktura bazy danych powstała w oparciu o Northwind
 
-![image](https://user-images.githubusercontent.com/25098043/149392748-ee1c3269-f9fc-48c0-a127-9ba6a7c2492b.png)
+![image](https://user-images.githubusercontent.com/16435458/149630401-16334d16-e142-43ce-b2c6-353bfa38bc0b.png)
 
 # Swagger
 Zasoby udostępniane są za pomocą REST. Po uruchomieniu `./run.sh`, swagger ui nasłuchuje na porcie :8080
+link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
 
-![image](https://user-images.githubusercontent.com/25098043/149392682-889df9b5-0263-480d-adaa-ebcdddedf919.png)
+![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
 
 # Liquibase i inicjalizacja bazy danych
 
@@ -47,7 +48,7 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 > `Suppliers`
 > `Categories`
 - Operacje składania zamówień na produkty
--- za pomocą `/order` oraz BODY 
+-- za pomocą POST `/order` oraz BODY 
 `{
   "customerId": "string",
   "employeeId": 0,
