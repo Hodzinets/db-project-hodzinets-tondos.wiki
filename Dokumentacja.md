@@ -72,8 +72,13 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 - pobieranie danych z tabel
 > `Products`
 > `Customers`
+> `CustomerDemographic`
 > `Employees`
+> `Suppliers`
+> `Categories`
+> `Regions`
+> `Shippers`
+> `Territories`
 - kontrola zasobów za pomocą `liquibase`
 - transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
-- Operacje wyszukiwania informacji i raportowania (realizacja złożonych zapytań o dane)
 - itp.
