@@ -42,6 +42,9 @@ Tabela `databasechangeloglock` jest wykorzystywana do blokowania modyfikacji baz
 
 ![image](https://user-images.githubusercontent.com/25098043/149393741-006ca2c9-75b6-464a-8e48-ab0f15e8c103.png)
 
+Po inicjalizacji, widzimy że tabele wypełnione są danymi:
+
+![image](https://user-images.githubusercontent.com/25098043/149850524-b708cf0b-a3b8-44ff-b7bc-9da328a5c7d5.png)
 
 
 # Zrealizowane funkcjonalności
