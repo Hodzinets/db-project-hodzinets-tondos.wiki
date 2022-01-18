@@ -27,6 +27,8 @@ link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
 
 ![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
 
+![image](https://user-images.githubusercontent.com/25098043/149850398-fb4562ae-6725-4a27-b450-c12314efe29b.png)
+
 # Liquibase i inicjalizacja bazy danych
 
 Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase tworzy tabele oraz wypewnie ich korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
