@@ -18,7 +18,7 @@ Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z
 > `Categories`
 - Operacje składania zamówień na produkty
 -- za pomocą POST `/order`
-- pobieranie danych z tabel
+- Pobieranie danych z tabel
 > `Products`
 > `Customers`
 > `CustomerDemographic`
@@ -28,8 +28,8 @@ Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z
 > `Regions`
 > `Shippers`
 > `Territories`
-- kontrola zasobów za pomocą `liquibase`
-- transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
+- Kontrola zasobów za pomocą `liquibase`
+- Transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
 - Kontrola wydajności. Wszystki metody `getAll` w aplikacji są wykonane z poiarem czasowym wypisanym w logach.
 
 # Środowisko
