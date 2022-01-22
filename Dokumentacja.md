@@ -30,7 +30,7 @@ Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z
 > `Territories`
 - kontrola zasobów za pomocą `liquibase`
 - transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
-- Weryfikacja wydajności
+- Kontrola wydajności. Wszystki metody `getAll` w aplikacji są wykonane z poiarem czasowym wypisanym w logach
 
 # Środowisko
 Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na komputerze.
