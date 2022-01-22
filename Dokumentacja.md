@@ -166,11 +166,11 @@ Dalej jest stworzony Order
 
 ![image](https://user-images.githubusercontent.com/16435458/150633704-19916c95-1040-469c-8f39-21b0cdc6ab6a.png)
 
-Zanim tworzymy OrderDetails. Podczas tego sprawdzamy, czy Produkt istnieje i czy jest dostepna liczba prodóktów w magazynie
+Następnie tworzymy OrderDetails. Podczas tego sprawdzamy, czy Produkt istnieje i czy jest dostepna liczba produktów w magazynie
 
 ![image](https://user-images.githubusercontent.com/16435458/150633753-9b6957ce-1bbb-4cf3-a4b6-f3180f4a5ef5.png)
 
-W przypadku podanej zlej liczby produktów, występyje blęd, a tranzakcja zostaję skasowana.
+W przypadku podanej zlej liczby produktów, występuje błąd, a tranzakcja zostaję skasowana.
 
 ![image](https://user-images.githubusercontent.com/16435458/150633807-943550f9-d138-4e16-82fa-bda54ccaf78b.png)
 
