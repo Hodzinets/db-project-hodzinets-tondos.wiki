@@ -1,6 +1,10 @@
 # Opis
 Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z wykorzystaniem bazy danych **PostgreSQL**.
 
+# Autorzy
+* Mateusz Tondos
+* Roman Hodzinets
+
 # Środowisko
 Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na komputerze.
 
