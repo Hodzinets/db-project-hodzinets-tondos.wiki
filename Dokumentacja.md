@@ -49,8 +49,6 @@ link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
 
 ![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
 
-![image](https://user-images.githubusercontent.com/25098043/149850398-fb4562ae-6725-4a27-b450-c12314efe29b.png)
-
 # Zrealizowane funkcjonalności
 
 - Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
