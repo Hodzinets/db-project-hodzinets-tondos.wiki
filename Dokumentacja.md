@@ -25,15 +25,8 @@ Struktura bazy danych powstała w oparciu o Northwind
 
 ![image](https://user-images.githubusercontent.com/16435458/149630401-16334d16-e142-43ce-b2c6-353bfa38bc0b.png)
 
-# Swagger
-Zasoby udostępniane są za pomocą REST. Po uruchomieniu `./run.sh`, swagger ui nasłuchuje na porcie :8080
-link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
 
-![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
-
-![image](https://user-images.githubusercontent.com/25098043/149850398-fb4562ae-6725-4a27-b450-c12314efe29b.png)
-
-# Liquibase i inicjalizacja bazy danych
+# Liquibase i inicjalizacja
 
 Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase tworzy tabele oraz wypewnie ich korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
 
@@ -50,6 +43,13 @@ Po inicjalizacji, widzimy że tabele wypełnione są danymi:
 
 ![image](https://user-images.githubusercontent.com/25098043/149850524-b708cf0b-a3b8-44ff-b7bc-9da328a5c7d5.png)
 
+# Swagger
+Zasoby udostępniane są za pomocą REST. Po uruchomieniu `./run.sh`, swagger ui nasłuchuje na porcie :8080
+link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
+
+![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
+
+![image](https://user-images.githubusercontent.com/25098043/149850398-fb4562ae-6725-4a27-b450-c12314efe29b.png)
 
 # Zrealizowane funkcjonalności
 
