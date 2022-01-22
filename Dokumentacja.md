@@ -153,9 +153,9 @@ Chcąc zupdatować adres tego dostawcy, wykorzystamy endpoint `PUT ​/supplier�
 
 Wreszcie, aby usunąć danego dostawcę możemy sykorzystać `DELETE ​/supplier​/{supplierId}` wraz z `supplierId=31`
 
-# Dodanie Orderów, tranzakcyjność
+# Dodanie Orderów, transakcyjność
 
-Tranzakcyjność tworzenia orderów jest zapewniona przy pomocy adnotacji @Trasactional.
+Transakcyjność tworzenia orderów jest zapewniona przy pomocy adnotacji @Trasactional.
 ![image](https://user-images.githubusercontent.com/16435458/150633649-93b41c2a-bbb8-407c-9001-60a1ea015946.png)
 
 Na początku tworzenia orderów sprawdzamy, czy istnieją encję Shipper, Customer oraz Employee powiązane z nowym zamówiniem.
