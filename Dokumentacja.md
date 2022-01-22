@@ -61,6 +61,8 @@ Mamy do dyspozycji następujące operacje:
 
 ![image](https://user-images.githubusercontent.com/25098043/150633083-6ed9788c-f073-4fbf-88ce-059c3e791078.png)
 
+### Create
+
 Tworzymy suppliera korzystając z `POST /supplier` z następującym body:
 
 ```
@@ -80,6 +82,8 @@ Tworzymy suppliera korzystając z `POST /supplier` z następującym body:
 ```
 
 Po uruchomieniu dostajemy odpowiedź z nowo stworzonym dostawcą oraz kodem HTTP 200.
+
+### Read
 
 Nasz nowo dodany dostawca pojawia się w kolekcji dostawców zwracanej przez `GET /suppliers`:
 
@@ -104,6 +108,8 @@ Nasz nowo dodany dostawca otrzymał id = 31. Możemy za jego pomocą wysłać za
 }
 ```
 
+### Update
+
 Chcąc zupdatować adres tego dostawcy, wykorzystamy endpoint `PUT ​/supplier​/{supplierId}`. Wysyłamy zapytanie z parametrem `supplierId=31` oraz BODY, w którym znajduje się nowy adres:
 ```
 {
@@ -120,6 +126,8 @@ Chcąc zupdatować adres tego dostawcy, wykorzystamy endpoint `PUT ​/supplier�
   "homePage": "polimex.pl"
 }
 ```
+
+### Delete
 
 Wreszcie, aby usunąć danego dostawcę możemy sykorzystać `DELETE ​/supplier​/{supplierId}` wraz z `supplierId=31`
 
