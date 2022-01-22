@@ -10,6 +10,28 @@ Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z
 * PostgreSQL
 * Liquibase
 
+
+# Zrealizowane funkcjonalności
+
+- Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
+> `Suppliers`
+> `Categories`
+- Operacje składania zamówień na produkty
+-- za pomocą POST `/order`
+- pobieranie danych z tabel
+> `Products`
+> `Customers`
+> `CustomerDemographic`
+> `Employees`
+> `Suppliers`
+> `Categories`
+> `Regions`
+> `Shippers`
+> `Territories`
+- kontrola zasobów za pomocą `liquibase`
+- transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
+- Weryfikacja wydajności
+
 # Środowisko
 Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na komputerze.
 
@@ -314,44 +336,3 @@ Nieistniejący `"shipperId": 9876`:
 Wszystki metody getAll w aplikacji są wykonane z poiarem czasowym wypisanym w logach:
 
 ![image](https://user-images.githubusercontent.com/16435458/150633855-20fadc6a-a721-499e-95c3-f3d888804bdd.png)
-
-# Zrealizowane funkcjonalności
-
-- Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
-> `Suppliers`
-> `Categories`
-- Operacje składania zamówień na produkty
--- za pomocą POST `/order` oraz BODY 
-`{
-  "customerId": "string",
-  "employeeId": 0,
-  "freight": true,
-  "orderDetails": [
-    {
-      "discount": 0,
-      "productId": 0,
-      "quantity": 0
-    }
-  ],
-  "requiredDate": "2022-01-15",
-  "shipAddress": "string",
-  "shipCity": "string",
-  "shipCountry": "string",
-  "shipName": "string",
-  "shipPostalCode": "string",
-  "shipRegion": "string",
-  "shipperId": 0
-}`
-- pobieranie danych z tabel
-> `Products`
-> `Customers`
-> `CustomerDemographic`
-> `Employees`
-> `Suppliers`
-> `Categories`
-> `Regions`
-> `Shippers`
-> `Territories`
-- kontrola zasobów za pomocą `liquibase`
-- transakcyjna realizacja operacji zakupu z wykorzystaniem `@Transactional`
-- itp.
