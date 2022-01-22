@@ -54,7 +54,74 @@ link-> [http://localhost:8080/swagger-ui/](http://localhost:8080/swagger-ui/)
 
 ![image](https://user-images.githubusercontent.com/16435458/149630369-fbe170e0-ae52-4489-a230-6fc17eb9d20e.png)
 
-# Przykładowe operacje na bazie danych
+# Przykładowe operacje na bazie danych - Supplier
+Po uruchomieniu dockera, należy udać się do http://localhost:8080/swagger-ui/#/. Załóżmy, że chcemy dodać nowego dostawcę: Supplier
+
+Mamy do dyspozycji następujące operacje:
+
+![image](https://user-images.githubusercontent.com/25098043/150633083-6ed9788c-f073-4fbf-88ce-059c3e791078.png)
+
+Tworzymy suppliera korzystając z `POST /supplier` z następującym body:
+
+```
+{
+  "address": "ul. Krakowska",
+  "city": "Kraków",
+  "companyName": "Polimex",
+  "contactName": "Jan Kowalski",
+  "contactTitle": "Pan",
+  "country": "Polska",
+  "fax": "1234512323",
+  "homePage": "polimex.pl",
+  "phone": "+48 501 123 435",
+  "postalCode": "31-070",
+  "region": "malopolskie"
+}
+```
+
+Po uruchomieniu dostajemy odpowiedź z nowo stworzonym dostawcą oraz kodem HTTP 200.
+
+Nasz nowo dodany dostawca pojawia się w kolekcji dostawców zwracanej przez `GET /suppliers`:
+
+![image](https://user-images.githubusercontent.com/25098043/150633270-d9d1b0dc-734f-4242-8e90-f1af0d1df309.png)
+
+Nasz nowo dodany dostawca otrzymał id = 31. Możemy za jego pomocą wysłać zapytanie o dane dostawcy o tym id korzystając z `GET ​/supplier​/{supplierId}`. Otrzymujemy kompletną strukturę reprezentującą dostawcę w bazie danych:
+
+```
+{
+  "id": 31,
+  "companyName": "Polimex",
+  "contactName": "Jan Kowalski",
+  "contactTitle": "Pan",
+  "address": "ul. Krakowska",
+  "city": "Kraków",
+  "region": "malopolskie",
+  "postalCode": "31-070",
+  "country": "Polska",
+  "phone": "+48 501 123 435",
+  "fax": "1234512323",
+  "homePage": "polimex.pl"
+}
+```
+
+Chcąc zupdatować adres tego dostawcy, wykorzystamy endpoint `PUT ​/supplier​/{supplierId}`. Wysyłamy zapytanie z parametrem `supplierId=31` oraz BODY, w którym znajduje się nowy adres:
+```
+{
+  "companyName": "Polimex",
+  "contactName": "Jan Kowalski",
+  "contactTitle": "Pan",
+  "address": "ul. Warszawska 2/3",
+  "city": "Kraków",
+  "region": "malopolskie",
+  "postalCode": "31-070",
+  "country": "Polska",
+  "phone": "+48 501 123 435",
+  "fax": "1234512323",
+  "homePage": "polimex.pl"
+}
+```
+
+Wreszcie, aby usunąć danego dostawcę możemy sykorzystać `DELETE ​/supplier​/{supplierId}` wraz z `supplierId=31`
 
 # Zrealizowane funkcjonalności
 
