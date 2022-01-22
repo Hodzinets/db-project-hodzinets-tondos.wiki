@@ -5,6 +5,11 @@ Projekt jest aplikacją bazodanową napisaną przy pomocy **Java Spring Boot** z
 * Mateusz Tondos
 * Roman Hodzinets
 
+# Technologie
+* Java Spring Boot
+* PostgreSQL
+* Liquibase
+
 # Środowisko
 Dla działania aplikacja potrzebuje zainstalowanego Maven oraz Docker na komputerze.
 
@@ -26,9 +31,9 @@ Struktura bazy danych powstała w oparciu o Northwind
 ![image](https://user-images.githubusercontent.com/16435458/149630401-16334d16-e142-43ce-b2c6-353bfa38bc0b.png)
 
 
-# Liquibase i inicjalizacja
+# Prezentacja technologii - Liquibase
 
-Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase tworzy tabele oraz wypewnie ich korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022)
+Baza danych inicjalizowana jest domyślnymi wartościami. Narzędzie Liquibase tworzy tabele oraz wypewnie ich korzystając ze skryptów znajdujących się [tutaj](https://github.com/Hodzinets/db-project-hodzinets-tondos/tree/main/app/src/main/resources/db/changelog/2022).
 
 Aby kontrolować wersję bazy danych, liquibase tworzy dwie wewnętrzne tabele - `databasechangelog` oraz `databasechangeloglock`. Tabele te są źródłem informacji dla liquibase o tym, które migracje (pliki z sql z powyższego katalogu zostały wykonane).
 
