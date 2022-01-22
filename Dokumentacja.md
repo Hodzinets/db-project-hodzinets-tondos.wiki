@@ -131,6 +131,33 @@ Chcąc zupdatować adres tego dostawcy, wykorzystamy endpoint `PUT ​/supplier�
 
 Wreszcie, aby usunąć danego dostawcę możemy sykorzystać `DELETE ​/supplier​/{supplierId}` wraz z `supplierId=31`
 
+# Dodanie Orderów, transakcyjność
+
+Transakcyjność tworzenia orderów jest zapewniona przy pomocy adnotacji @Trasactional.
+![image](https://user-images.githubusercontent.com/16435458/150633649-93b41c2a-bbb8-407c-9001-60a1ea015946.png)
+
+Na początku tworzenia orderów sprawdzamy, czy istnieją encję Shipper, Customer oraz Employee powiązane z nowym zamówiniem.
+
+![image](https://user-images.githubusercontent.com/16435458/150633689-1e7cb861-fd5d-4370-bb2f-8e0048a50e9e.png)
+
+Dalej jest stworzony Order 
+
+![image](https://user-images.githubusercontent.com/16435458/150633704-19916c95-1040-469c-8f39-21b0cdc6ab6a.png)
+
+Zanim tworzymy OrderDetails. Podczas tego sprawdzamy, czy Produkt istnieje i czy jest dostepna liczba prodóktów w magazynie
+
+![image](https://user-images.githubusercontent.com/16435458/150633753-9b6957ce-1bbb-4cf3-a4b6-f3180f4a5ef5.png)
+
+W przypadku podanej zlej liczby produktów, występyje blęd, a tranzakcja zostaję skasowana.
+
+![image](https://user-images.githubusercontent.com/16435458/150633807-943550f9-d138-4e16-82fa-bda54ccaf78b.png)
+
+# Pomiary wydajności
+
+Wszystki metody getAll w aplikacji są wykonane z poiarem czasowym wypisanym w logach:
+
+![image](https://user-images.githubusercontent.com/16435458/150633855-20fadc6a-a721-499e-95c3-f3d888804bdd.png)
+
 # Zrealizowane funkcjonalności
 
 - Zostały zrealizowane mechanizmy implementujące operacje CRUD na wybranych tabelach:
